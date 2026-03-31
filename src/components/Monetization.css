@@ -1,0 +1,10 @@
+.Monetization-main {
+    width: 100%;
+    min-height:100vh;
+    background: linear-gradient(135deg,rgb(41, 204, 155),rgb(45, 111, 113));
+    display: flex;
+    flex-wrap: wrap;
+    gap:10px;
+    padding-top: 80px; 
+    padding-left: 5px;
+}

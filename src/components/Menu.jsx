@@ -1,10 +1,16 @@
+import { useNavigate } from 'react-router-dom';
 import './Menu.css'
 import { useState } from 'react';
 
 function Menu() {
-
+    const navigate = useNavigate();
     const [openMenu, setOpenmenu] = useState(false);
-    const menuItems = ['About us','Monetization','Business','occasional'];
+    const menuItems = [
+        { name: 'About us', path: '/about' },
+        { name: 'Monetization', path: '/monetization' },
+        { name: 'Business', path: '/business' },
+        { name: 'Occasional', path: 'occasional' }
+    ]
 
     const handleMenu = () => {
         setOpenmenu(prev => !prev);
@@ -17,16 +23,17 @@ function Menu() {
                 {openMenu ? '✕' : '☰'}
             </button>
             {openMenu &&
-            <div className="openMenu">
-                {
-                    menuItems.map((item)=>(
-                        <button className='btn-item'>{item}</button>
-                    ))
-                }
-            </div>
-        }
+                <div className="openMenu">
+                    {
+                        menuItems.map((item) => (
+                            <button className='btn-item'  onClick={()=>{navigate(item.path)}}>{item.name}</button>
+                        ))
+                    }
+                </div>
+
+            }
         </div>
-        
+
 
     </>)
 }
