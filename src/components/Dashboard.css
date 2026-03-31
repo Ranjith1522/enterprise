@@ -1,0 +1,26 @@
+.dashboard-main {
+    width: 100%;
+    min-height:100vh;
+    background: linear-gradient(135deg,rgb(41, 204, 155),rgb(45, 111, 113));
+    display: flex;
+    flex-wrap: wrap;
+    gap:10px;
+    padding-top: 80px; 
+    padding-left: 5px;
+}
+
+.dashboard-item{
+    display: flex;
+    flex-direction: row;
+}
+
+.card {
+    width: calc(33.33% - 20px);
+    margin-top: 10px;
+    height: 150px;
+    /* width: 200px; */
+    border: 1px solid black;
+    align-content: center;
+    justify-items: center;
+    border-radius: 5px;
+}
