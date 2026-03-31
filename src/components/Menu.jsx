@@ -6,7 +6,7 @@ function Menu() {
     const navigate = useNavigate();
     const [openMenu, setOpenmenu] = useState(false);
     const menuItems = [
-        { name: 'About us', path: '/about' },
+        { name: 'Register', path: '/register' },
         { name: 'Monetization', path: '/monetization' },
         { name: 'Business', path: '/business' },
         { name: 'Occasional', path: 'occasional' }

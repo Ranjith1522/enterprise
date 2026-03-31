@@ -1,0 +1,44 @@
+.register-form {
+    width: 100%;
+    min-height:100vh;
+    background: linear-gradient(135deg,rgb(255, 109, 69),rgb(83, 244, 249));
+    display: flex;
+    flex-wrap: wrap;
+    gap:10px;
+    padding-top: 80px; 
+    padding-left: 5px;
+    align-items: center;
+    justify-content: center;
+    /* background-color: white; */
+}
+
+.form-card {
+    padding: 5px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    height:400px;
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: linear-gradient(135deg,rgb(227, 114, 242),rgb(240, 19, 240));
+    border-radius: 5px;
+}
+
+input {
+    border-radius: 4px;
+    height: 40px;
+}
+
+label {
+    display: flex;
+    align-items: flex-start;
+}
+
+.submit-btn {
+    margin-left: 380px;
+    margin-top: 179px;
+    width: 100px;
+    height: 50px;
+}
