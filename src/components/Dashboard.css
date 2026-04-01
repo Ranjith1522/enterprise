@@ -24,3 +24,14 @@
     justify-items: center;
     border-radius: 5px;
 }
+
+
+.search-item input {
+    width: 860px;
+    margin-left: 45%;
+}
+
+.search-item icon {
+    /* position: relative; */
+    margin-left: 45%;
+}

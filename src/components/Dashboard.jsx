@@ -22,6 +22,10 @@ function Dashboard() {
     return (
         <>
             <div className="dashboard-main">
+                <div className='search-item'>
+                    <span className="icon">🔍</span>
+                    <input placeholder='search...'/>
+                </div>
                 {products.map((productItem) => (
                         <div className="card" key={productItem.id}>
                             <p>{productItem.title}</p>
