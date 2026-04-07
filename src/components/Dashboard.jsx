@@ -21,17 +21,19 @@ function Dashboard() {
 
     return (
         <>
-            <div className="dashboard-main">
+            <div className="dashboard-container">
                 <div className='search-item'>
-                    <span className="icon">🔍</span>
-                    <input placeholder='search...'/>
+                    <input className="search-input" placeholder='🔍search...' />
+                    <button className='btn'>Search</button>
                 </div>
-                {products.map((productItem) => (
+                <div className="dashboard-main">
+                    {products.map((productItem) => (
                         <div className="card" key={productItem.id}>
                             <p>{productItem.title}</p>
                             <p>{productItem.id}</p>
-                        </div>       
-                ))}
+                        </div>
+                    ))}
+                </div>
             </div>
         </>
     )
